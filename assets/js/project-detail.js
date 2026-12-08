@@ -52,7 +52,7 @@
   const claimBtn = document.getElementById('detailWhatsapp');
   if (claimBtn) {
     const message = 'Hello SAAFORA, I came across your ' + project.name + ' project and would like to discuss a similar project of mine.';
-    claimBtn.href = 'https://wa.me/918111843786?text=' + encodeURIComponent(message);
+    claimBtn.href = 'https://wa.me/917034172333?text=' + encodeURIComponent(message);
   }
 
   container.classList.add('is-ready');

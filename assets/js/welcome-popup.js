@@ -1,7 +1,7 @@
 (function () {
   const SESSION_KEY = 'saaforaPromoShown';
   const SHOW_DELAY_MS = 6000;
-  const WHATSAPP_NUMBER = '918111843786';
+  const WHATSAPP_NUMBER = '917034172333';
   const WHATSAPP_MESSAGE = 'Hello SAAFORA, I came across your website and would like to know more about the 10% welcome offer. I would like to discuss my project and the service I am interested in.';
 
   const overlay = document.getElementById('promoOverlay');

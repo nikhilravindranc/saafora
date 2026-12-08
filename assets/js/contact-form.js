@@ -2,7 +2,7 @@
   const form = document.getElementById('contactForm');
   if (!form) return;
 
-  const WHATSAPP_NUMBER = '918111843786';
+  const WHATSAPP_NUMBER = '917034172333';
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
