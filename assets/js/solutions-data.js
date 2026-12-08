@@ -32,7 +32,14 @@ const SAAFORA_SOLUTIONS = [
     tagline: "Surfaces that complete the space.",
     image: "assets/img/solutions/05-wall.jpg",
     icon: `<rect x="6" y="6" width="20" height="20" rx="0.5" stroke="currentColor" stroke-width="1.4"/><path d="M6 13h9M15 13v13M6 20h20" stroke="currentColor" stroke-width="1"/><path d="M20 6v7M6 6v7" stroke="var(--color-taupe)" stroke-width="1"/>`,
-    items: ["Interior Gypsum Plastering", "Gypsum Wall Systems", "Gypsum Partitions", "PVC Wall Paneling", "WPVC Wall Paneling", "Decorative Cladding", "Interior Wall Finishing", "Exterior Wall Finishing"]
+    items: ["Gypsum Wall Systems", "Gypsum Partitions", "PVC Wall Paneling", "WPVC Wall Paneling", "Decorative Cladding", "Interior Wall Finishing", "Exterior Wall Finishing"]
+  },
+  {
+    title: "Gypsum Plastering",
+    tagline: "Smooth, true walls and ceilings.",
+    image: "assets/img/solutions/05-wall.jpg",
+    icon: `<rect x="6" y="9" width="20" height="14" rx="0.5" stroke="currentColor" stroke-width="1.4"/><path d="M6 23h20" stroke="var(--color-taupe)" stroke-width="1.4"/><path d="M10 16h12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M10 19.5h8" stroke="var(--color-taupe)" stroke-width="1.4" stroke-linecap="round"/>`,
+    items: ["Interior Wall Plastering", "Ceiling Plastering", "Machine-Applied Gypsum Plaster", "Smooth Finish Walls", "Ready-for-Paint Surfaces", "Residential & Commercial Plastering"]
   },
   {
     title: "Interior Solutions",

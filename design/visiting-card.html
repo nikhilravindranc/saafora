@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAAFORA Visiting Card</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#2C2F44; --taupe:#b4947d; --cream:#EAE7E2; --mist:#D0D2DE;
+    --w:90mm; --h:50mm;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Manrope',sans-serif;background:#d9d6d1;min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:28px;padding:40px 20px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6b6760;margin-bottom:-14px}
+  .card{width:var(--w);height:var(--h);position:relative;overflow:hidden;flex-shrink:0;box-shadow:0 10px 30px rgba(20,21,32,.25)}
+  /* scale up on screen only */
+  @media screen{.card{zoom:2}}
+
+  /* ---------- FRONT ---------- */
+  .front{background:var(--navy);display:flex;align-items:center;justify-content:center}
+  .front::before{content:"";position:absolute;inset:3mm;border:.25mm solid rgba(180,148,125,.55)}
+  .front img{width:62mm;height:auto;display:block;margin-top:-1mm}
+  .front .tag{position:absolute;left:0;right:0;bottom:6.2mm;text-align:center;font-size:1.9mm;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--taupe);padding-left:.32em}
+
+  /* ---------- BACK ---------- */
+  .back{background:var(--cream);color:var(--navy);display:grid;grid-template-columns:27mm 1fr}
+  .back .side{background:var(--navy);position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.6mm;padding:4mm}
+  .back .side .mark{width:14mm;height:17mm;overflow:hidden}
+  .back .side .mark img{height:17mm;width:auto;max-width:none;display:block}
+  .back .side .rule{width:7mm;height:.3mm;background:var(--taupe)}
+  .back .side span{font-size:1.65mm;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--taupe);text-align:center;line-height:1.7;padding-left:.2em}
+  .back .info{padding:5.5mm 5mm 5mm 6mm;display:flex;flex-direction:column;justify-content:space-between}
+  .name{font-family:'Cormorant Garamond',serif;font-size:5.6mm;font-weight:600;line-height:1;letter-spacing:.01em}
+  .role{margin-top:1.4mm;font-size:1.9mm;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#8a6f4f}
+  .contacts{display:flex;flex-direction:column;gap:1.9mm;font-size:2.55mm;font-weight:500;line-height:1.25}
+  .row{display:flex;align-items:flex-start;gap:2.2mm}
+  .row svg{width:3mm;height:3mm;flex-shrink:0;margin-top:.1mm;stroke:#8a6f4f;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .row small{display:block;font-size:1.5mm;letter-spacing:.14em;text-transform:uppercase;color:#8a6f4f;font-weight:700;margin-bottom:.2mm}
+
+  @media print{
+    @page{size:90mm 50mm;margin:0}
+    body{background:none;padding:0;gap:0;display:block}
+    .label{display:none}
+    .card{box-shadow:none;page-break-after:always;break-after:page}
+  }
+</style>
+</head>
+<body>
+
+<div class="label">Front</div>
+<div class="card front">
+  <img src="../assets/img/saafora-lockup-light.png" alt="SAAFORA">
+  <div class="tag">A Member of SMG Group</div>
+</div>
+
+<div class="label">Back</div>
+<div class="card back">
+  <div class="side">
+    <div class="mark"><img src="../assets/img/saafora-lockup-light.png" alt=""></div>
+    <div class="rule"></div>
+    <span>Interior<br>&amp; Exterior</span>
+  </div>
+  <div class="info">
+    <div>
+      <div class="name">Rafi Iqbal</div>
+      <div class="role">Director</div>
+    </div>
+    <div class="contacts">
+      <div class="row">
+        <svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        <div><small>Call</small>+91 62826 06630</div>
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>
+        <div><small>WhatsApp</small>+91 70341 72333</div>
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        <div><small>Email</small>hello@saafora.in</div>
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        <div>Marhaba Complex, Kadamkode,<br>Palakkad, Kerala</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
